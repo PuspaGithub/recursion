@@ -63,7 +63,6 @@ console.log(subSet([1,2,3,4], 0, 0))
 subseq("abc") → ["abc","ab","ac","a","bc","b","c",""]
 Hint: same tree, but current is a string, or an array you join at the end.
 
-*/
 
 function subSet(str, current="", result = [], i=0){
     if(i === str.length){
@@ -83,3 +82,5 @@ function subSet(str, current="", result = [], i=0){
 }
 
 console.log(subSet("abc"))
+
+*/
